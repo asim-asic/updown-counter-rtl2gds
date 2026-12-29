@@ -53,7 +53,7 @@ flowchart LR
 - Manual coverage counters for wrap up, wrap down, hold, direction change and reset while counting
 
 ![Waveform](docs/waveform.png)
-
+[UVM run summary](docs/uvm_output.txt)
 ## Results
 
 | Item | Result |
