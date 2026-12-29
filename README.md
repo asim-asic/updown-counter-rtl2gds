@@ -1,5 +1,14 @@
 # 8-bit Up-Down Counter: RTL to GDSII
 
+![License](https://img.shields.io/badge/License-MIT-green)
+![Verilog](https://img.shields.io/badge/Verilog-RTL-blue)
+![Linted](https://img.shields.io/badge/Linted-Verilator-yellow)
+![Formatted](https://img.shields.io/badge/Formatted-Verible-ff69b4)
+![UVM](https://img.shields.io/badge/UVM-Passed-brightgreen)
+![Signoff](https://img.shields.io/badge/DRC%20%7C%20LVS-Clean-brightgreen)
+![PDK](https://img.shields.io/badge/PDK-sky130-orange)
+![OS](https://img.shields.io/badge/OS-Linux-brightgreen)
+
 A small design taken through the complete ASIC flow with the SkyWater sky130 PDK: specification, RTL, verification, synthesis, physical design, sign-off, timing exploration and gate-level simulation.
 
 The goal was to learn every stage, so the design is kept small on purpose.
@@ -127,3 +136,9 @@ Makefile    flow automation
 - The simulator edition does not support covergroups, so coverage is counted manually
 - Gate-level simulation is functional only, without timing annotation
 - Possible next steps: register `en` and `up` to shorten the input path, and try a shared shuttle such as Tiny Tapeout
+
+## License
+
+This project is licensed under the MIT License.
+
+© 2027 Asim Khan (asim-asic)
