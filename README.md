@@ -53,7 +53,20 @@ flowchart LR
 - Manual coverage counters for wrap up, wrap down, hold, direction change and reset while counting
 
 ![Waveform](docs/waveform.png)
-[UVM run summary](docs/uvm_output.txt)
+
+#### UVM run summary
+```
+# UVM_INFO @ 0: reporter [RNTST] Running test counter_test...
+# UVM_INFO /home/asim-asic/counter/uvm/counter_coverage.sv(23) @ 7920: uvm_test_top.env.cov [COV] wrap_up=7 wrap_down=7 hold=107 dir_change=166 mid_reset=1
+# UVM_INFO /home/asim-asic/counter/uvm/counter_scoreboard.sv(40) @ 7920: uvm_test_top.env.scb [SCB] checks=792 errors=0
+# UVM_INFO :    6
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# [COV]     1
+# [RNTST]     1
+# [SCB]     1
+```
 ## Results
 
 | Item | Result |
