@@ -1,0 +1,10 @@
+read_liberty -lib sky130.lib
+read_verilog ../../rtl/counter.v
+hierarchy -check -top counter
+synth -top counter -flatten
+dfflibmap -liberty sky130.lib
+abc -liberty sky130.lib
+opt_clean -purge
+check -assert
+tee -o area.rpt stat -liberty sky130.lib
+write_verilog -noattr counter_netlist.v

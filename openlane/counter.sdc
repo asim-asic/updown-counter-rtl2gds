@@ -1,0 +1,6 @@
+create_clock -name clk -period $::env(CLOCK_PERIOD) [get_ports clk]
+set_clock_uncertainty 0.25 [get_clocks clk]
+set_input_delay  2.0 -clock clk [get_ports {en up rst_n}]
+set_output_delay 2.0 -clock clk [get_ports {count[*] wrap}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__buf_2 -pin X [get_ports {en up rst_n}]
+set_load 0.03 [all_outputs]
